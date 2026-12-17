@@ -189,3 +189,22 @@ html[lang="ru"] .hero-copy{max-width:620px}
 html[lang="ru"] .hero-lead{max-width:490px}
 @media(max-width:900px){html[lang="ru"] .hero h1{font-size:clamp(43px,6.2vw,62px);letter-spacing:-2px}}
 @media(max-width:650px){html[lang="ru"] .hero h1{font-size:clamp(42px,11vw,56px);letter-spacing:-2px;line-height:1.08}html[lang="ru"] .topbar{gap:7px}html[lang="ru"] .brand{font-size:13px}html[lang="ru"] .nav-cta{font-size:10px;padding:8px 9px}html[lang="ru"] .hero{padding-top:132px}}
+
+
+/* Real-device screenshot gallery */
+.screenshots-section{padding-top:90px;padding-bottom:110px}
+.screenshot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:42px}
+.screenshot-card{position:relative;display:block;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#1d1917;aspect-ratio:16/9;box-shadow:0 16px 38px #0003;transition:transform .3s,border-color .3s,box-shadow .3s}
+.screenshot-card:hover{transform:translateY(-4px);border-color:#ed895477;box-shadow:0 22px 48px #0006}
+.screenshot-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1);background:#171514}
+.screenshot-card:hover img{transform:scale(1.035)}
+.screenshot-feature{grid-column:span 2;aspect-ratio:2.05/1}
+.screenshot-caption{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:4px;padding:34px 20px 17px;background:linear-gradient(transparent,#090807df);color:#fff}
+.screenshot-caption b{font:650 13px Manrope,sans-serif}
+.screenshot-caption small{font-size:10px;color:#d2c5bc}
+html[lang="ru"] .screenshot-caption b{font-family:Manrope,Arial,sans-serif}
+.screenshot-lightbox{position:fixed;z-index:1000;inset:0;display:none;align-items:center;justify-content:center;padding:5vw;background:#080706ed;backdrop-filter:blur(16px)}
+.screenshot-lightbox.open{display:flex}
+.screenshot-lightbox img{display:block;max-width:94vw;max-height:88vh;object-fit:contain;border-radius:8px;box-shadow:0 25px 90px #000b}
+.screenshot-lightbox button{position:absolute;top:22px;right:25px;width:42px;height:42px;border:1px solid #ffffff35;border-radius:50%;background:#ffffff12;color:white;font-size:25px;cursor:pointer}
+@media(max-width:650px){.screenshots-section{padding-top:65px;padding-bottom:80px}.screenshot-grid{grid-template-columns:1fr;gap:13px;margin-top:30px}.screenshot-feature{grid-column:auto;aspect-ratio:16/9}.screenshot-caption{padding:30px 14px 13px}.screenshot-caption b{font-size:12px}}

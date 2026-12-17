@@ -8,11 +8,20 @@ The website provides project information, installation resources, downloads, and
 
 https://flinchiks6.github.io/ubuntu-davinci-site/
 
+## Downloads
+
+**Ubuntu Davinci Installer**
+
+- [Windows x64](https://github.com/flinchiks6/ubuntu-davinci-install/releases/latest/download/UbuntuDavinciInstaller-win-x64.zip)
+- [Linux x64](https://github.com/flinchiks6/ubuntu-davinci-install/releases/latest/download/UbuntuDavinciInstaller-linux-x64.zip)
+
+[All installer releases](https://github.com/flinchiks6/ubuntu-davinci-install/releases)
+
 ## Related repositories
 
 - [Ubuntu Davinci](https://github.com/flinchiks6/Ubuntu-Davinci) — system images and project source
-- [Releases](https://github.com/flinchiks6/Ubuntu-Davinci/releases) — available builds
-- [Installer](https://github.com/flinchiks6/ubuntu-davinci-test) — desktop installation utility
+- [Firmware releases](https://github.com/flinchiks6/Ubuntu-Davinci/releases) — available builds
+- [Installer source](https://github.com/flinchiks6/ubuntu-davinci-install) — desktop installation utility
 
 ## Languages
 

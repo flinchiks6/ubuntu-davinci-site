@@ -208,3 +208,22 @@ html[lang="ru"] .screenshot-caption b{font-family:Manrope,Arial,sans-serif}
 .screenshot-lightbox img{display:block;max-width:94vw;max-height:88vh;object-fit:contain;border-radius:8px;box-shadow:0 25px 90px #000b}
 .screenshot-lightbox button{position:absolute;top:22px;right:25px;width:42px;height:42px;border:1px solid #ffffff35;border-radius:50%;background:#ffffff12;color:white;font-size:25px;cursor:pointer}
 @media(max-width:650px){.screenshots-section{padding-top:65px;padding-bottom:80px}.screenshot-grid{grid-template-columns:1fr;gap:13px;margin-top:30px}.screenshot-feature{grid-column:auto;aspect-ratio:16/9}.screenshot-caption{padding:30px 14px 13px}.screenshot-caption b{font-size:12px}}
+
+
+/* Performance tuning: keep the visual style while reducing mobile rendering cost */
+@media(max-width:650px){
+  .noise{display:none}
+  .topbar{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .hero-glow{filter:blur(48px)}
+  .hero-glow.glow-one{width:230px;height:230px}
+  .hero-glow.glow-two{width:190px;height:190px}
+  .float-chip,.device-stage .chip-top,.device-stage .chip-bottom{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .section,.ticker,.install-band,.closing{content-visibility:auto;contain-intrinsic-size:auto 700px}
+  .screenshot-card,.screenshot-card img{transition:none}
+  .screenshot-card:hover{transform:none;box-shadow:0 12px 26px #0003}
+  .screenshot-card:hover img{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .pulse,.mi9t,.hero-glow{animation:none!important}
+  .screenshot-card,.screenshot-card img{transition:none!important}
+}

@@ -25,3 +25,48 @@
 .footer .profile-link b{font-weight:400}
 @media(max-width:900px){.device-stage{height:500px}.mi9t{width:190px;height:390px}}
 @media(max-width:650px){.device-stage{height:430px;margin-top:22px}.mi9t{width:176px;height:365px}.device-stage .chip-top{top:45px;right:-5px}.device-stage .chip-bottom{bottom:35px;left:-5px}}
+
+/* Mi 9T: pop-up selfie camera is offset toward the upper-left */
+.mi9t-camera-pop{
+  left:32%;
+  top:-22px;
+  width:27px;
+  height:25px;
+  border-radius:5px 5px 3px 3px;
+  background:linear-gradient(90deg,#181719 0%,#393638 28%,#77716d 55%,#242224 100%);
+  border:1px solid #8e8580;
+  box-shadow:0 3px 8px #0008,inset 0 1px 2px #ffffff30;
+}
+.mi9t-camera-pop span{
+  top:5px;
+  left:50%;
+  width:9px;
+  height:9px;
+  background:radial-gradient(circle at 35% 35%,#9fb5c6 0 10%,#25313c 32%,#050607 72%);
+  border:1px solid #a9a4a1;
+  box-shadow:0 0 0 1px #111;
+}
+.mi9t-camera-pop::after{
+  content:"";
+  position:absolute;
+  left:2px;
+  top:5px;
+  width:2px;
+  height:12px;
+  border-radius:2px;
+  background:linear-gradient(#ff6a63,#c72e37);
+  box-shadow:0 0 5px #ff514b80;
+}
+.mi9t-screen::before{
+  content:"";
+  position:absolute;
+  z-index:4;
+  top:3px;
+  left:50%;
+  transform:translateX(-50%);
+  width:28px;
+  height:2px;
+  border-radius:2px;
+  background:#08090b;
+  opacity:.75;
+}

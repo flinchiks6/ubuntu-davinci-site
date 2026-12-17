@@ -131,3 +131,42 @@
 .mi9t-wallpaper{
   background:linear-gradient(145deg,#292a2d 0%,#17181a 58%,#242528 100%)!important;
 }
+
+/* Documentation and Wiki pages */
+.knowledge-page{min-height:100vh;background:radial-gradient(ellipse at 82% 10%,#542d2228,transparent 34%),var(--bg)}
+.knowledge-page .topbar{position:relative}
+.knowledge-main,.article-main{max-width:1040px;margin:0 auto;padding:100px 7% 115px}
+.knowledge-main h1,.article-main h1{font:700 clamp(48px,7vw,78px)/1.04 Manrope,sans-serif;letter-spacing:-4px;margin:22px 0;color:var(--text)}
+.knowledge-main h1 span{color:var(--orange)}
+.knowledge-lead{max-width:680px;color:#b1a69e;font-size:15px;line-height:1.9;margin:0 0 48px}
+.knowledge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.knowledge-card{display:block;min-height:210px;padding:27px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#24201e,#191615);transition:transform .25s,border-color .25s}
+.knowledge-card:hover{transform:translateY(-4px);border-color:#e9855455}
+.knowledge-card>span,.knowledge-card>b{font:700 9px Manrope;letter-spacing:1.5px;color:#d98a60}
+.knowledge-card h2{font:650 22px Manrope;letter-spacing:-.7px;margin:22px 0 9px}
+.knowledge-card p{color:#a89e96;font-size:12px;line-height:1.8;min-height:43px}
+.knowledge-card>b{display:inline-block;margin-top:12px;letter-spacing:.3px}
+.knowledge-callout,.wiki-note,.article-warning{margin-top:28px;padding:22px 24px;border:1px solid #e68a4533;border-radius:10px;background:#d9773810;color:#c0b3a9;font-size:12px;line-height:1.8}
+.knowledge-callout>b,.wiki-note>b,.article-warning>b{color:#f0a078;font:700 11px Manrope;letter-spacing:.7px}
+.knowledge-callout p,.wiki-note p,.article-warning p{margin:7px 0 0}
+.article-main{max-width:850px;padding-top:70px}
+.article-main .back-link{display:inline-block;color:#d9956f;font-size:12px;margin-bottom:42px}
+.article-main h1{font-size:clamp(43px,6vw,66px);margin:18px 0 25px}
+.article-main h1 em{font-family:Georgia,serif;color:#f28a55;font-weight:400}
+.article-main h2{font:650 22px Manrope;letter-spacing:-.5px;margin:42px 0 13px}
+.article-main p,.article-main li{color:#b4aaa2;font-size:13px;line-height:1.9}
+.article-main ul,.article-main ol{padding-left:22px}
+.article-main li{padding:3px 0}
+.article-main a:not(.button):not(.back-link){color:#f0a078;text-decoration:underline;text-decoration-color:#f0a07855;text-underline-offset:3px}
+.article-main code{color:#f2a078;background:#f27b421c;padding:2px 6px;border-radius:4px}
+.article-warning{margin:28px 0}
+.knowledge-table{margin:20px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.knowledge-table>div{display:flex;justify-content:space-between;gap:20px;padding:14px 18px;border-bottom:1px solid var(--line);color:#aaa099;font-size:12px}
+.knowledge-table>div:last-child{border:0}
+.knowledge-table b{color:#f0e7e0;font-weight:600}
+.article-footer{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:40px}
+.download-meta{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0 4px}
+.download-meta span{font-size:8px;letter-spacing:1px;color:#b7a59a;border:1px solid #ffffff1b;border-radius:20px;padding:6px 9px}
+.download-secondary{display:inline-block;margin:12px 0 0 15px;color:#a99b91;font-size:10px}
+.download-link{margin-top:12px}
+@media(max-width:650px){.knowledge-main,.article-main{padding:65px 7% 80px}.knowledge-main h1,.article-main h1{letter-spacing:-2.5px}.knowledge-grid{grid-template-columns:1fr}.knowledge-card{min-height:185px}.knowledge-lead{font-size:13px}.knowledge-table>div{font-size:11px;padding:12px}.download-secondary{display:block;margin-left:0}}

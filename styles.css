@@ -178,3 +178,14 @@
 .topbar .language-switch{margin-left:auto;margin-right:14px}
 @media(max-width:900px){.topbar .language-switch{margin-left:auto;margin-right:8px}.nav{gap:15px}}
 @media(max-width:650px){.topbar{gap:8px}.topbar .language-switch{margin-left:auto;margin-right:4px}.language-switch a{min-width:28px;padding:6px 6px}.nav-cta{padding:9px 11px}}
+
+/* Russian homepage typography and responsive layout */
+html[lang="ru"] body{font-family:"DM Sans",Arial,sans-serif}
+html[lang="ru"] .brand,html[lang="ru"] .hero h1,html[lang="ru"] .section h2,html[lang="ru"] .install-inner h2,html[lang="ru"] .closing h2,html[lang="ru"] .feature-card h3,html[lang="ru"] .knowledge-main h1,html[lang="ru"] .article-main h1,html[lang="ru"] .knowledge-card h2{font-family:"Manrope",Arial,sans-serif}
+html[lang="ru"] .hero h1{font-size:clamp(48px,5.6vw,78px);letter-spacing:-2.8px;line-height:1.08}
+html[lang="ru"] .hero h1 em,html[lang="ru"] .section h2 em,html[lang="ru"] .install-inner h2 em,html[lang="ru"] .closing h2 em{letter-spacing:-1.5px}
+html[lang="ru"] .nav{gap:clamp(10px,1.65vw,24px)}
+html[lang="ru"] .hero-copy{max-width:620px}
+html[lang="ru"] .hero-lead{max-width:490px}
+@media(max-width:900px){html[lang="ru"] .hero h1{font-size:clamp(43px,6.2vw,62px);letter-spacing:-2px}}
+@media(max-width:650px){html[lang="ru"] .hero h1{font-size:clamp(42px,11vw,56px);letter-spacing:-2px;line-height:1.08}html[lang="ru"] .topbar{gap:7px}html[lang="ru"] .brand{font-size:13px}html[lang="ru"] .nav-cta{font-size:10px;padding:8px 9px}html[lang="ru"] .hero{padding-top:132px}}

@@ -212,7 +212,6 @@ html[lang="ru"] .screenshot-caption b{font-family:Manrope,Arial,sans-serif}
 
 /* Performance tuning: keep the visual style while reducing mobile rendering cost */
 @media(max-width:650px){
-  .noise{display:none}
   .topbar{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   .hero-glow{filter:blur(48px)}
   .hero-glow.glow-one{width:230px;height:230px}

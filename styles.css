@@ -85,3 +85,43 @@
   background:#08090b;
   opacity:.75;
 }
+
+
+/* GNOME desktop preview based on the user's Ubuntu screenshot */
+.mi9t-wallpaper{
+  position:absolute!important;inset:0!important;display:block!important;
+  background:#151414 url("assets/mi9t-ubuntu-wallpaper.svg") center center/100% 100% no-repeat!important;
+}
+.gnome-topbar{
+  position:absolute;z-index:6;top:0;left:0;right:0;height:19px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 6px;background:rgba(17,17,17,.94);color:#f2f2f2;
+  font:500 5.7px "DM Sans",sans-serif;letter-spacing:.1px;
+  box-shadow:0 1px 3px #0008;
+}
+.gnome-topbar time{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:6px}
+.gnome-pill{display:flex;align-items:center;gap:3px}
+.gnome-pill i{display:block;width:21px;height:6px;border-radius:8px;background:#f4f4f4}
+.gnome-pill b{display:block;width:4px;height:4px;border-radius:50%;background:#888}
+.gnome-tray{white-space:nowrap;font-size:5.5px}
+.gnome-dock{
+  position:absolute;z-index:5;left:0;top:19px;bottom:0;width:18px;
+  display:flex;flex-direction:column;align-items:center;gap:9px;
+  padding:7px 0 8px;background:rgba(23,22,22,.86);
+  box-shadow:1px 0 5px #0005;
+}
+.gnome-dock span{
+  width:12px;height:13px;border-radius:3px;display:grid;place-items:center;
+  color:#e8e8e8;font:700 8px "DM Sans",sans-serif;
+  background:linear-gradient(145deg,#f7f7f7,#b9b9b9);
+  border:1px solid #888;box-shadow:0 1px 3px #0008;
+}
+.gnome-dock .dock-files{background:#3185e5;color:white;border-color:#b7d5ff}
+.gnome-dock .dock-drive{border-radius:3px;background:linear-gradient(145deg,#fff,#c8c8c8);position:relative}
+.gnome-dock .dock-drive:after{content:"";width:4px;height:4px;border-radius:50%;background:#e8e8e8;box-shadow:0 0 2px #aaa}
+.gnome-dock .dock-apps{
+  margin-top:auto;background:transparent;border:0;box-shadow:none;
+  color:#fff;font-size:14px;letter-spacing:-3px;
+}
+.gnome-window-hint{display:none}
+.mi9t-status,.mi9t-dock,.mi9t-gesture,.mi9t-mark,.mi9t-word{display:none!important}

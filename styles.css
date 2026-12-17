@@ -227,3 +227,38 @@ html[lang="ru"] .screenshot-caption b{font-family:Manrope,Arial,sans-serif}
   .pulse,.mi9t,.hero-glow{animation:none!important}
   .screenshot-card,.screenshot-card img{transition:none!important}
 }
+
+
+/* Zoom-safe navigation: English labels need more room than the Russian ones.
+   Collapse the desktop navigation before it can overflow at browser zoom. */
+@media(max-width:1100px){
+  .topbar{gap:10px}
+  .topbar .nav{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    padding:22px 6%;
+    background:rgba(25,22,21,.97);
+    border-bottom:1px solid var(--line);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+    flex-direction:column;
+    align-items:flex-start;
+    gap:18px;
+  }
+  .topbar .nav.open{display:flex}
+  .topbar .nav-cta{margin-left:auto}
+  .topbar .menu-toggle{display:grid;gap:5px;padding:8px;background:transparent;border:0}
+  .topbar .menu-toggle i{width:19px;height:1px;background:#eee;display:block}
+  .topbar .language-switch{margin-left:auto}
+}
+@media(min-width:651px) and (max-width:1100px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(240px,.8fr);gap:18px}
+  .hero h1{font-size:clamp(44px,5.2vw,60px);letter-spacing:-2.8px}
+  .hero-lead{font-size:14px}
+}
+@media(max-width:650px){
+  .topbar .language-switch{margin-left:auto}
+}

@@ -125,3 +125,9 @@
 }
 .gnome-window-hint{display:none}
 .mi9t-status,.mi9t-dock,.mi9t-gesture,.mi9t-mark,.mi9t-word{display:none!important}
+
+
+/* Temporarily disable the desktop wallpaper */
+.mi9t-wallpaper{
+  background:linear-gradient(145deg,#292a2d 0%,#17181a 58%,#242528 100%)!important;
+}
